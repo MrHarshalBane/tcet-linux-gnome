@@ -9,7 +9,9 @@ rm /usr/bin/welcome
 mv /usr/bin/welcome-after /usr/bin/welcome
 
 rm -vf /etc/sudoers.d/g_wheel
-rm -vf /etc/sddm.conf.d/autologin.conf
+if [ -f /etc/gdm/custom.conf ]; then
+    sed -i '/^AutomaticLogin/d' /etc/gdm/custom.conf
+fi
 rm -vf /etc/polkit-1/rules.d/49-nopasswd_global.rules
 rm -vf /root/{.automated_script.sh,.zlogin}
 rm -vf /usr/share/pixmaps/{archlinux-logo.png,archlinux-logo.svg,archlinux-logo-text.png,archlinux-logo-text.svg}

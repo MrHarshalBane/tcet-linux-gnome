@@ -230,7 +230,7 @@ firewalld
 # Git
 git
 
-# Thunar
+# X11 Automation Tool
 xdotool
 
 # Xed as Default text editor
@@ -276,9 +276,6 @@ ttc-iosevka
 
 # Aur helper
 yay
-
-#tcet-linux-keyring
-tcet-linux-keyring
 
 # Code Runner
 tcet-linux-code-runner
